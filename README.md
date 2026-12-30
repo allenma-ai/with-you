@@ -40,7 +40,7 @@ So far it has only been tried with Claude. It speaks your language; English, Tra
 
 ## Credits
 
-All the artwork is original and drawn by the code in this repository. The AI signs are our own little drawings, not the companies' logos. The page uses the fonts already on your device. The demo images use LXGW WenKai and Klee One, both SIL Open Font License, not included here.
+All the artwork is original and drawn by the code in this repository. The AI signs are our own little drawings, not the companies' logos. The page uses the fonts already on your device. The demo images use PingFang for Chinese, and LXGW WenKai and Klee One for English and Japanese; the last two are SIL Open Font License, not included here.
 
 ## Good to know
 

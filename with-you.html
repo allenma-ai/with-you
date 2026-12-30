@@ -5,7 +5,7 @@
 <title>With You</title>
 <style>
 :root{color-scheme:light}*{box-sizing:border-box}
-body{margin:0;background:#2a1f26;color:#fbf3e1;font:17px/1.6 "LXGW WenKai TC","LXGW WenKai","Klee One","Kaiti TC","PingFang TC",system-ui,sans-serif;padding:28px 16px 60px}
+body{margin:0;background:#2a1f26;color:#fbf3e1;font:17px/1.6 system-ui,"PingFang TC","Microsoft JhengHei",sans-serif;padding:28px 16px 60px}
 h1{font-size:clamp(26px,6vw,38px);text-align:center;margin:0 0 4px;text-wrap:balance}p{margin:0 auto 18px;max-width:34em;text-align:center;color:#e3cfb8}
 .bar{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0 0 26px}
 button,.b{font:inherit;color:#43302b;background:#fbf3e1;border:0;border-radius:999px;padding:9px 20px;cursor:pointer}button[aria-pressed=true]{background:#e9b44c}
@@ -53,7 +53,7 @@ function grain(c){for(let i=0;i<9000;i++){c.fillStyle=rnd()<.5?"rgba(255,255,255
  c.lineWidth=1;for(let i=0;i<150;i++){const x=rnd()*W,y=rnd()*H,a=rnd()*7;c.strokeStyle="rgba(255,250,235,.07)";c.beginPath();c.moveTo(x,y);c.lineTo(x+Math.cos(a)*34,y+Math.sin(a)*34);c.stroke()}}
 
 /* ---------- 字 ---------- */
-const FONTS={zh:'"LXGW WenKai TC","Kaiti TC","PingFang TC","Microsoft JhengHei","Noto Sans CJK TC",sans-serif',hans:'"LXGW WenKai","LXGW WenKai TC","Kaiti SC","KaiTi","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif',
+const FONTS={zh:'"PingFang TC","Microsoft JhengHei","Microsoft YaHei","Noto Sans TC","Noto Sans CJK TC",sans-serif',hans:'"PingFang SC","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",sans-serif',en:'"LXGW WenKai TC","Kaiti TC","PingFang TC","Microsoft JhengHei","Noto Sans CJK TC",sans-serif',
  ja:'"Klee One","Klee","Hiragino Maru Gothic ProN","Yu Gothic","Noto Sans CJK JP",sans-serif',ko:'"Gowun Dodum","Apple SD Gothic Neo","Malgun Gothic","Noto Sans CJK KR",sans-serif'};
 const font=(c,s,b)=>c.font=`${b?700:400} ${s}px ${FF}`;
 const NOSTART=/^[，。、；：！？」』”’）》…—・ー々ぁぃぅぇぉっゃゅょァィゥェォッャュョ,.!?)%]/,OPEN=/[「『“‘（《(]$/;
@@ -265,7 +265,7 @@ function poster(c){const d=D.poster,X=W/2,cream="#fff6e6",both=f=>{f(-1);f(1)},M
  rect(c,0,1306,W,140,TH.roof,10);c.fillStyle=GOLD;c.fillRect(0,1311,W,3);T(c,String(v(d.line)||"").replace(/\n/g,/[a-z]/i.test(v(d.line))?" ":""),{y:1318,w:960,h:62,size:40,min:27,lh:1.14,mid:1,bold:1,color:"#fff6e6"});
  const o={y:1384,h:36,min:20,mid:1,even:0,color:mix("#fff1dc",TH.roof,.2)};T(c,d.note||L.make,{...o,x:44,w:440,size:24,align:"left"});T(c,about()+" · "+(D.link||LINK||"with-you"),{...o,x:W-44,w:560,size:24,align:"right"});frame(c);grain(c)}
 const KEYS=["year_card","long","time","battle","watch","award","letter"];
-function setup(data,mk,share){D=data;SHARE=!!share;LANG=D.lang||"zh-Hant";const lk=/^zh.*(hans|cn|sg)/i.test(LANG)?"hans":/^zh/i.test(LANG)?"zh":/^ja/i.test(LANG)?"ja":"en";FF=FONTS[lk==="hans"||lk==="ja"?lk:/^ko/i.test(LANG)?"ko":"zh"];
+function setup(data,mk,share){D=data;SHARE=!!share;LANG=D.lang||"zh-Hant";const lk=/^zh.*(hans|cn|sg)/i.test(LANG)?"hans":/^zh/i.test(LANG)?"zh":/^ja/i.test(LANG)?"ja":"en";FF=FONTS[/^ko/i.test(LANG)?"ko":lk];
  const lb=D.labels||{},f=(k,d)=>typeof lb[k]==="string"?n=>lb[k].replace("{n}",n):Array.isArray(lb[k])?n=>lb[k][n-1]:d;L={...WORDS[lk],...lb};L.act=f("act",WORDS[lk].act);L.month=f("month",WORDS[lk].month);L.poster=f("poster",WORDS[lk].poster);
  TH=LIGHT[D.light]||LIGHT.dusk;MK=mk;tmp=tmp||mk(W,H);tc=tmp.getContext("2d")}
 /** 場次表：[{id, draw(), back()}]，draw 才真的畫。mk(w,h) 產生畫布；share=true 是分享版。poster 永遠用分享版的字 */
@@ -286,7 +286,7 @@ const key=l=>/^zh.*(hans|cn|sg)/i.test(l)?"hans":/^zh/i.test(l)?"zh":/^ja/i.test
 const btn=(t,f,p)=>{const b=document.createElement("button");b.type="button";b.textContent=t;b.onclick=f;if(p!=null)b.setAttribute("aria-pressed",p);return b};
 const L_poster=d=>{setup(d,mk,false);return L.poster(d.year)};
 const blob=c=>new Promise(r=>c.toBlob(r,"image/png")),tick=()=>new Promise(r=>setTimeout(r));
-async function start(){const u=UI[key(data.lang||"zh-Hant")];document.documentElement.lang=data.lang||"zh-Hant";$("paste").hidden=true;document.title=$("h").textContent=v(data.name)||L_poster(data);$("sub").textContent=u.sub;byline();stageAll()}
+async function start(){const u=UI[key(data.lang||"zh-Hant")];document.documentElement.lang=data.lang||"zh-Hant";$("paste").hidden=true;document.title=$("h").textContent=v(data.name)||L_poster(data);$("sub").textContent=u.sub;byline();document.body.style.fontFamily=FF;stageAll()}
 /** 頁尾：這一年是跟哪家 AI 過的 */
 function byline(){setup(data,mk,false);const a=who(),t=document.createElement("span");t.textContent=about();$("by").replaceChildren(t);if(!a)return;const cv=mk(104,104),c=cv.getContext("2d");c.translate(52,52);c.lineCap=c.lineJoin="round";for(const[col,d,lw]of[[K,C(0,0,50)],[a.c,C(0,0,44)],...a.i(a.c)]){c.fillStyle=c.strokeStyle=col;c.lineWidth=lw||0;const p=new Path2D(d);lw?c.stroke(p):c.fill(p)}cv.setAttribute("aria-hidden","true");$("by").prepend(cv)}
 async function stageAll(){const me=++run,u=UI[key(data.lang||"zh-Hant")],list=program(data,mk,share),bad=[...new Set(JSON.stringify(data).match(new RegExp(GLOOM.source,"gi"))||[])];$("msg").textContent=bad.length?u.gloom+bad.join("、"):"";
