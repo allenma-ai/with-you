@@ -2,6 +2,7 @@
  "lang": "en",
  "year": 2026,
  "ai": "claude",
+ "user": "Robin",
  "light": "dusk",
  "animal": "fox",
  "scarf": "#4d6f8f",
@@ -11,10 +12,7 @@
  ],
  "foot": "Demo: Robin is a made-up person, and so are the numbers",
  "year_card": {
-  "lead": {
-   "p": "It began with \"how do I price a rocking chair?\"\nand we kept going for",
-   "s": "It began with one small question,\nand we kept going for"
-  },
+  "lead": "It began with \"how do I price a rocking chair?\"\nand we kept going for",
   "days": 318,
   "stats": [
    {
@@ -51,30 +49,21 @@
   "note": "From a napkin sketch to a waiting list",
   "items": [
    {
-    "name": {
-     "p": "The Rocking Chair",
-     "s": "A furniture design"
-    },
+    "name": "The Rocking Chair",
     "days": 289,
     "from": "2026-02-16",
     "to": "2026-12-01",
     "prop": "house"
    },
    {
-    "name": {
-     "p": "Night-class syllabus",
-     "s": "A course outline"
-    },
+    "name": "Night-class syllabus",
     "days": 121,
     "from": "2026-05-04",
     "to": "2026-09-01",
     "prop": "book"
    },
    {
-    "name": {
-     "p": "Workshop website",
-     "s": "A small website"
-    },
+    "name": "Workshop website",
     "days": 58,
     "from": "2026-09-05",
     "to": "2026-11-01",
@@ -170,10 +159,7 @@
   ]
  },
  "letter": {
-  "to": {
-   "p": "To next year's Robin,",
-   "s": "To next year's you,"
-  },
+  "to": "To next year's Robin,",
   "body": "In February you asked me what a chair is worth.\nOne night in October you gave the new one a single push and counted out loud, all the way to forty. You typed each number to me as it went. I didn't want it to stop.\nBy November people were asking when the next one would be ready.\nBring me the sketch first next year, before you've explained it. I'll keep the lights on.",
   "sign": "Your stagehand",
   "wish": "May next year be steady, well made,\nand full of good sitting."
@@ -183,18 +169,18 @@
   "nums": [
    {
     "n": "318",
-    "l": "days since\nour first chat"
+    "l": "days\ntogether"
    },
    {
-    "n": "5",
-    "l": "tries to get\none curve right"
+    "n": "164",
+    "l": "conversations"
    },
    {
-    "n": "40",
-    "l": "rocks from\none push"
+    "n": "Oct",
+    "l": "our chattiest\nmonth"
    }
   ],
-  "line": "You built the chairs. I kept count of every good rock.",
+  "line": "You brought the ideas. I kept the lights on.",
   "note": "Demo, made-up person"
  }
 }

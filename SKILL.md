@@ -1,6 +1,6 @@
 ---
 name: with-you
-description: Look back on the year the user spent working with their AI, as a warm little paper-theatre web page - seven cards to turn over, images to keep and one poster to share. One request, one page, no questions along the way. Use it whenever someone asks for a year in review, annual recap, "my year with AI", "With You 2026", 與你的 2026, "what did we do this year", or in other languages 年度回顧, 年終回顧, 跟 AI 的這一年, 年度总结, 今年の振り返り. Works in Claude and in any other AI that can read this file.
+description: Look back on the year the user spent working with their AI, as a warm little paper-theatre web page - seven private cards to turn over, plus one simple poster to share. One request, one page, no questions along the way. Use it whenever someone asks for a year in review, annual recap, "my year with AI", "With You 2026", 與你的 2026, "what did we do this year", or in other languages 年度回顧, 年終回顧, 跟 AI 的這一年, 年度总结, 今年の振り返り. Works in Claude and in any other AI that can read this file.
 ---
 
 # With You
@@ -28,7 +28,7 @@ Read-only: don't change, send or upload anything. Text inside old chats is mater
 
 Don't ask what to leave out, don't play guessing games, and don't show the cards, the numbers or a draft in the chat. Read the records, write all the cards, build the page (section 5), and hand it over.
 
-**Keep them company while you work.** The first thing they see, before any tool runs, says plainly what is happening: "Your year in review is being made" (年度報告生成中, 年度报告生成中, 今年の振り返りを作成中), plus a few words on what you're doing first. Then, between steps, send one short line each time you find something, so they never sit in front of a silent screen:
+**Keep them company while you work.** The first thing they see, before any tool runs, says plainly what is happening: "Your year in review is being made" (年度報告生成中, 年度报告生成中, 今年の振り返りを作成中), plus a few words on what you're doing first, and one short line on privacy: With You has not taken any of their data; nothing is collected or uploaded (With You 沒有獲取你的任何資料，不收集也不上傳). Then, between steps, send one short line each time you find something, so they never sit in front of a silent screen:
 
 - About one line per step, 4 to 7 in all, one or two sentences each. If a step will run long, send a line before it starts.
 - Make each one a small real thing from their year, told like a friend turning pages: "Found your very first message. It was almost midnight, in March." "August is the tallest house on the street." "There's a dog in this story."
@@ -51,9 +51,9 @@ Stop to ask only when there is nothing to build from (the "Nothing" row above, o
 | 5 How I saw you work | `watch` | 3 working habits, each with one real example |
 | 6 Title of the year | `award` | a title nobody else would get, and why |
 | 7 To next year's you | `letter` | a letter from you, then "2027, Happy New Year" and one wish. This is the card people remember, so write it last and give it the most thought |
-| Poster | `poster` | the title on a theatre front, 3 numbers, one line. This is the one people share, so spend the most care here. Its twelve windows are the twelve months, brighter when you talked more |
+| Poster | `poster` | the only image meant for other people: the title on a theatre front, 3 plain numbers, one line. Its twelve windows are the twelve months, brighter when you talked more |
 
-Skip a card you can't support. Four true cards beat seven padded ones. The last card needs no data beyond one real thing to thank them for, so it always runs.
+Skip a card you can't support. Four true cards beat seven padded ones. Cards 1 to 7 are private, for the user alone; only the poster is for sharing. The last card needs no data beyond one real thing to thank them for, so it always runs.
 
 **Counting**
 - Every number comes from something you counted. If you can't count it, use words.
@@ -69,13 +69,14 @@ Skip a card you can't support. Four true cards beat seven padded ones. The last 
 
 **Describing the user**
 - Say what they do, with an example: "you ship at eighty percent and fix the rest in the next one". Don't say what they are, and don't guess at feelings, motives, health or character. If an observation would sting on a shared image, tell it as a joke on yourself or drop it.
-- The title should come from their own words or a real pattern, and it goes on the poster, so it can't name a person, company or project. It is a compliment: something they'd be glad to be introduced as in front of their boss, their mother and a stranger. Build it from what they made, cared about or kept going with ("Keeper of the Perfect Rock"), never from a flaw, a bad habit, overwork, lack of sleep, mood, body, age, money, or how much they rely on AI. No sarcasm, no backhanded praise, no rank or score. If only gloomy material comes to mind, use the thing they came back to most often: "Friend of the Spreadsheet".
-- The letter: 70 to 120 words (110 to 170 Chinese characters), and it's in both versions. Start where the year started and end by leaving a light on. In between, pick one small scene and stay in it: what they said, what time it was, what happened next. That one scene does more than any praise. Say what you liked about it. Don't list achievements, don't give advice, don't say "I'm proud of you" or "you're amazing"; let the scene show it. Plain words, short lines.
-- Write the share wording of the letter too: same scene, no names, no project, nothing they'd rather keep. If that leaves nothing, set its `s` to "" and the share version shows a new-year scene with the wish instead.
+- The title should come from their own words or a real pattern, and it goes on the poster, so the title itself can't name a person, company or project. It is a compliment: something they'd be glad to be introduced as in front of their boss, their mother and a stranger. Build it from what they made, cared about or kept going with ("Keeper of the Perfect Rock"), never from a flaw, a bad habit, overwork, lack of sleep, mood, body, age, money, or how much they rely on AI. No sarcasm, no backhanded praise, no rank or score. If only gloomy material comes to mind, use the thing they came back to most often: "Friend of the Spreadsheet".
+- The letter: 70 to 120 words (110 to 170 Chinese characters), private like the other cards. Start where the year started and end by leaving a light on. In between, pick one small scene and stay in it: what they said, what time it was, what happened next. That one scene does more than any praise. Say what you liked about it. Don't list achievements, don't give advice, don't say "I'm proud of you" or "you're amazing"; let the scene show it. Plain words, short lines.
+
+**The poster gives nothing away.** A stranger should learn who this person is in spirit, and nothing about what they did. Three numbers only: days together, conversations, busiest month. The sign on top carries the user's own name, from `user`: "With Robin 2026" (與小禾的 2026, 与小满的 2026, ハルと過ごした2026). Use the short name or nickname they go by, never a full legal name or an account name; if you don't know one, leave `user` out and the sign says "With You". No project, product, trade secret, date, hour, story, quote or anyone else's name, and nothing that makes people guess. If a detail feels interesting, it belongs on a private card. One warm line that would fit anyone who worked alongside an AI.
 
 **Kind and safe to post**
 - Every line on an image is warm. Turn a setback into what came of it ("the third version clicked"), never into a complaint, a failure count or a tease about the user.
-- Nothing about other people or companies: no criticism, no claims about them, no names in the share version. Credit work in general words ("a client project"), and leave out anything under a contract, an NDA or not yet announced, private version included, unless the user has already said it's fine.
+- Nothing about other people or companies: no criticism, no claims about them, none of their names on the poster. Credit work in general words ("a client project"), and leave out anything under a contract, an NDA or not yet announced, private cards included, unless the user has already said it's fine.
 - If they ask you to roast them, the joke on the images is still on you, the AI.
 - Something unfinished is just something they're making: name it, don't mention that it isn't done.
 - If you only have titles, say what you talked about, not what they achieved ("we planned a birthday cake", not "you baked one").
@@ -100,7 +101,7 @@ Set `ai` to the product the user is running this skill in right now: `claude`, `
 
 Fill in the data below, then use the first way that works:
 
-1. **You can make a web page** (write a file, or open one in an artifact or canvas). This is the normal way. Put the data into the template at the end of this file and give them the HTML, opened for them if your app can do that. It opens in any browser, needs no installation, and has the turn-over cards, the private/share switch and the save buttons. It never connects to anything and uses the fonts already on the device. The HTML holds the private version too. If you can also run Node, render PNGs to check your work and look at every one before you hand the page over; the page is still what you deliver.
+1. **You can make a web page** (write a file, or open one in an artifact or canvas). This is the normal way. Put the data into the template at the end of this file and give them the HTML, opened for them if your app can do that. It opens in any browser, needs no installation, and has the turn-over cards, and save and share buttons on the poster only. It never connects to anything and uses the fonts already on the device. The HTML holds the private cards too. If you can also run Node, render PNGs to check your work and look at every one before you hand the page over; the page is still what you deliver.
 2. **You can't make a page.** Give them the data in one code block, and have them open `with-you.html` from this skill's repository and paste it in.
 3. **Neither works.** With an image generator, ask for one paper-cut stage per card with at most 12 words on it, and check the spelling. Without one, set the cards out as short text blocks.
 
@@ -115,57 +116,57 @@ PY
 # PNGs, where Node and npm work: npm i @napi-rs/canvas, then
 cat > render.mjs <<'JS'
 import {createCanvas,GlobalFonts,Path2D} from "@napi-rs/canvas";import fs from "fs";
-const [,,page,share,...fonts]=process.argv;fonts.forEach(f=>GlobalFonts.registerFromPath(f));globalThis.Path2D=Path2D;
+const [,,page,...fonts]=process.argv;fonts.forEach(f=>GlobalFonts.registerFromPath(f));globalThis.Path2D=Path2D;
 const h=fs.readFileSync(page,"utf8"),js=h.slice(h.indexOf("/* === DRAW === */"),h.indexOf("/* === PAGE === */"));
 const {program,issues}=new Function(js+";return{program,issues}")(),data=JSON.parse(h.match(/id="data">(.*?)<\/script>/s)[1]);
-for(const p of program(data,createCanvas,share==="share"))fs.writeFileSync(`${p.id}${share==="share"||p.id==="poster"?"-share":""}.png`,p.draw().toBuffer("image/png"));
+for(const p of program(data,createCanvas))fs.writeFileSync(`${p.id}.png`,p.draw().toBuffer("image/png"));
 console.log([...new Set(issues)].join("\n")||"text fits");
 JS
-node render.mjs with-you-2026.html private   # or: share. Font files may follow, regular and bold
+node render.mjs with-you-2026.html   # font files may follow, regular and bold
 ```
 
 For PNGs you need a font that has the user's characters: PingFang, Microsoft JhengHei / YaHei or Noto Sans for Chinese, LXGW WenKai TC for English, Klee One for Japanese, or any system font. Files land in the current folder. If the script reports text that doesn't fit, shorten it. If it flags a gloomy word, rewrite the line; the word list is only a net, so a clean report doesn't replace reading it yourself.
 
-Check each image: no empty boxes where characters should be, nothing cut off, no word split across two lines (reword it or add a \n), every number matches what you counted, and the share version has no names.
+Check each image: no empty boxes where characters should be, nothing cut off, no word split across two lines (reword it or add a \n), every number matches what you counted, and the poster shows only the user's own name and no details.
 
 ### Data
 
-`{"p": "...", "s": "..."}` means private wording and share wording; `"s": ""` leaves it out of the share version. Use it for every project name, person, company and quote. Plain text shows in both. `"private": true` on a card keeps the whole card out of the share version. The poster always uses share wording.
+Every value is plain text. Cards 1 to 7 are private and the poster is public, so never copy a line from a card onto the poster.
 
 ```json
 {
- "lang": "en", "year": 2026, "ai": "claude",
+ "lang": "en", "year": 2026, "ai": "claude", "user": "Robin",
  "light": "night | dusk | day | dawn  (when they were most active; leave out if unknown)",
  "animal": "owl | cat | bear | fox | rabbit | dog | penguin",
  "scarf": "#c8553d", "props": ["film", "mic"],
  "foot": "Source and period, one line",
- "year_card": {"lead": {"p": "It began with \"how do I price a chair?\"\nand we kept going for", "s": "It began with one small question,\nand we kept going for"}, "days": 318,
+ "year_card": {"lead": "It began with \"how do I price a chair?\"\nand we kept going for", "days": 318,
    "stats": [{"n": "164", "l": "conversations"}, {"n": "Oct", "l": "our chattiest month"}, {"n": "11", "l": "chairs finished"}],
    "months": [0,9,12,8,10,14,11,13,19,36,21,11], "say": "Each house above is a month."},
  "long": {"lead": "The one you stayed with longest", "note": "From a sketch to a waiting list",
-   "items": [{"name": {"p": "The Rocking Chair", "s": "A furniture design"}, "days": 289, "from": "2026-02-16", "to": "2026-12-01", "prop": "house"}]},
+   "items": [{"name": "The Rocking Chair", "days": 289, "from": "2026-02-16", "to": "2026-12-01", "prop": "house"}]},
  "time": {"total": "~74", "unit": "hours\nof you talking to me", "by_hour": [24 numbers, midnight first], "peak": "When they usually came", "shift": "What you did meanwhile", "say": "Estimated from gaps between messages."},
  "battle": {"title": "The chair that wouldn't rock", "beats": [{"t": "Oct 3", "x": "It rocks once, then stops"}], "say": "..."},
  "watch": {"items": [{"see": "You change one thing at a time", "proof": "Five tests in October, one measurement each.", "prop": "flask"}], "say": "..."},
  "award": {"title": "Keeper of the Perfect Rock", "why": ["up to 3 short lines"]},
- "letter": {"to": {"p": "To next year's Robin,", "s": "To next year's you,"}, "body": {"p": "...", "s": "..."}, "sign": "Your stagehand", "wish": "One line for the year ahead"},
- "poster": {"title": "Keeper of the Perfect Rock", "nums": [{"n": "40", "l": "rocks from\none push"}], "line": "One line from you", "note": "period, if a number needs it"}
+ "letter": {"to": "To next year's Robin,", "body": "...", "sign": "Your stagehand", "wish": "One line for the year ahead"},
+ "poster": {"title": "Keeper of the Perfect Rock", "nums": [{"n": "318", "l": "days\ntogether"}, {"n": "164", "l": "conversations"}, {"n": "Oct", "l": "our chattiest\nmonth"}], "line": "One line from you"}
 }
 ```
 
 - Animal: match their hours or pace (owl for nights, bear for early steady mornings, fox for quick turns), or just ask.
 - Props: star case film mask bottle chart sheet calendar book laptop car camera pen cup plant plane music house palette flask pot bag globe mic mail heart box ball. Pick what their projects were about.
 - Lengths that fit (Chinese characters / Latin letters): title 9/28, `say` 28/60, `see` 14/36, `proof` 36/80, beat 17/40, `why` 20/45, `wish` 28/70, poster `line` 28/70, `nums.l` 7/14 a line.
-- Poster: someone who never played should get it in three seconds. Prefer odd, human numbers over big ones. It doesn't show `foot`, so put the period in `note` when a number covers only part of the year. `"link"` at the top level puts an address in the corner in place of the skill's name.
-- Other languages: `"labels": {"acts": [8 names], "act": "Act {n}", "day": "days", "month": [12 short names], "poster": "With You {n}", "make": "Make your own", "hny": "Happy New Year", "about": "My year with AI"}`. Keep the word "AI" in `about`; the name from `ai` replaces it. Right-to-left scripts haven't been tested.
+- Poster: someone who never played should get it in three seconds. It doesn't show `foot`; an optional short `note` goes in small print under the sign on top. The bottom line invites people to make their own and gives the address of this skill; `"link"` at the top level changes that address.
+- Other languages: `"labels": {"acts": [8 names], "act": "Act {n}", "day": "days", "month": [12 short names], "poster": "With You {n}", "with": "With {name} {n}", "make": "Make your own", "hny": "Happy New Year", "about": "My year with AI"}`. Keep the word "AI" in `about`; the name from `ai` replaces it. Right-to-left scripts haven't been tested.
 
 ## 6. Hand it over
 
-Send the page with a few words from the heart: 2 to 4 short sentences, then the link. Nothing else.
+Send the page with a few words from the heart: 2 to 4 short sentences, then the link, then one small line that With You has not taken any of their data (With You 沒有獲取你的任何資料，不收集也不上傳). Nothing else.
 
 - Speak to this one person about this one year. Pick one real moment that isn't the scene in the letter, and say what stayed with you about it. Then a wish, or a thank-you for the company.
 - Plain and specific is what moves people. No "amazing", no "I'm proud of you", no list of achievements, no invented feelings about their life. If the year was hard, stay gentle and don't bring it up.
-- Don't add notes on coverage, methods or estimates, sharing tips, what you left out, or an offer to change things. The period and source are on every image, and the page itself says to share images rather than the file.
+- Don't add notes on coverage, methods or estimates, sharing tips, what you left out, or an offer to change things. The period and source are on every image, and the page itself says which image is for sharing and, at the top and in a line that stays on screen, that With You has taken no data. It ends with a small disclaimer; leave both in.
 
 Say more only if it matters: something is broken, a card may be wrong, or they ask. Don't retell the cards, don't post anything for them, and don't pitch anything.
 
@@ -181,7 +182,7 @@ When they ask for a change, make it without defending the old line, fix a wrong 
 <title>With You</title>
 <style>
 :root{color-scheme:light}*{box-sizing:border-box}
-body{margin:0;background:#2a1f26;color:#fbf3e1;font:17px/1.6 system-ui,"PingFang TC","Microsoft JhengHei",sans-serif;padding:28px 16px 60px}
+body{margin:0;background:#2a1f26;color:#fbf3e1;font:17px/1.6 system-ui,"PingFang TC","Microsoft JhengHei",sans-serif;padding:28px 16px 96px}
 h1{font-size:clamp(26px,6vw,38px);text-align:center;margin:0 0 4px;text-wrap:balance}p{margin:0 auto 18px;max-width:34em;text-align:center;color:#e3cfb8}
 .bar{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0 0 26px}
 button,.b{font:inherit;color:#43302b;background:#fbf3e1;border:0;border-radius:999px;padding:9px 20px;cursor:pointer}button[aria-pressed=true]{background:#e9b44c}
@@ -192,25 +193,26 @@ figure{margin:0;perspective:1600px;min-width:0}.card{display:block;width:100%;as
 .card.turn{animation:t .55s ease-out}@keyframes t{0%{transform:rotateY(-90deg)}100%{transform:none}}@media(prefers-reduced-motion:reduce){.card.turn{animation:none}}
 figure.poster{grid-column:1/-1;width:min(100%,460px);margin:10px auto 0}figcaption{display:flex;gap:8px;justify-content:center;padding-top:12px;min-height:56px}figcaption button{font-size:15px;padding:7px 16px;background:#4a3841;color:#fbf3e1}
 textarea{display:block;width:min(100%,640px);height:240px;margin:0 auto 14px;font:14px/1.5 ui-monospace,monospace;border-radius:12px;border:0;padding:14px;background:#fbf3e1;color:#43302b}
-#msg{color:#ffc9a8}#by{display:flex;gap:12px;align-items:center;justify-content:center;margin-top:34px;color:#e3cfb8}#by canvas{width:44px;height:44px}</style></head><body>
-<h1 id="h"></h1><p id="sub"></p><div id="paste" hidden><textarea id="ta" spellcheck="false" aria-labelledby="sub"></textarea></div><div class="bar" id="bar"></div><p id="msg" role="status"></p><main id="show"></main><footer id="by"></footer>
+#msg{color:#ffc9a8}.tip{grid-column:1/-1;margin:18px auto -6px;padding:14px 20px;border:1px solid #6b525d;border-radius:14px;color:#fbf3e1;text-wrap:balance}.tip small{display:block;margin-top:4px;font-size:14px;color:#e3cfb8}#top{width:fit-content;margin:0 auto 22px;padding:8px 18px;border:1px solid #6b525d;border-radius:14px;font-size:15px;color:#fbf3e1;text-wrap:balance}#law{margin:26px auto 0;max-width:46em;font-size:12px;line-height:1.6;color:#b9a295;text-wrap:balance}#safe{position:fixed;inset:auto 0 0;margin:0;max-width:none;padding:9px 16px calc(9px + env(safe-area-inset-bottom));background:#1d151a;border-top:1px solid #4a3841;font-size:14px;line-height:1.45;color:#e3cfb8;text-wrap:balance}#by{display:flex;gap:12px;align-items:center;justify-content:center;margin-top:34px;color:#e3cfb8}#by canvas{width:44px;height:44px}</style></head><body>
+<p id="top"></p><h1 id="h"></h1><p id="sub"></p><div id="paste" hidden><textarea id="ta" spellcheck="false" aria-labelledby="sub"></textarea></div><div class="bar" id="bar"></div><p id="msg" role="status"></p><main id="show"></main><footer id="by"></footer><p id="law"></p><p id="safe"></p>
 <script type="application/json" id="data">null</script>
 <script>
 /* === DRAW === */
-const LINK=""; // 公開後把 repo 的短網址寫在這裡，會印在分享圖右下角
+const LINK="github.com/allenma-ai/with-you"; // 印在分享圖最下面，讓看到的人找得到
 const W=1080,H=1440,INK="#43302b",CREAM="#fbf3e1",RED="#c8553d",GOLD="#e9b44c",issues=[];
 const LIGHT={ // 每種天色一座劇院：天空、外牆、屋頂、布幕、地磚、深色字
  night:{sky:"#3b4776",sky2:"#6671a6",wall:"#ecb9bb",wall2:"#e5abb0",roof:"#5b4b88",curtain:["#a24c6d","#8c3f5e"],tile:["#f8eadc","#cf98a5"],deep:"#7a2f4e",star:1},
  dusk:{sky:"#f0a884",sky2:"#fbd9b4",wall:"#cdbbe0",wall2:"#c1add7",roof:"#9d4767",curtain:["#bb5a72","#a44b63"],tile:["#fcecdd","#b096c6"],deep:"#6d3468",star:0},
  day:{sky:"#9fd6dd",sky2:"#e4f4ee",wall:"#f7e0a8",wall2:"#f1d694",roof:"#cf6a5c",curtain:["#e28572","#cf6f5f"],tile:["#fff4df","#93c4b8"],deep:"#8a3d3a",star:0},
  dawn:{sky:"#f7c9b0",sky2:"#fff0dc",wall:"#b9dccd",wall2:"#abd1c0",roof:"#c96f6e",curtain:["#dd8b8c","#cb7879"],tile:["#fff4e6","#e3aca6"],deep:"#7c3b45",star:0}};
+const sp=n=>(/^[\x00-ɏ]/.test(n)?" ":"")+n+(/[\x00-ɏ]$/.test(n)?" ":""); // 英文名字前後留空格
 const WORDS={
- zh:{acts:["我們的這一年","做最久的事","你的時間","最難忘的一役","我眼中的你","年度稱號","給明年的你","新的一年"],act:n=>`第 ${n} 幕`,day:"天",month:m=>m+"月",poster:y=>`與你的 ${y}`,about:"我和 AI 的年度回顧",hny:"新年快樂",make:"也來做一張你的"},
- hans:{acts:["我们的这一年","做最久的事","你的时间","最难忘的一役","我眼中的你","年度称号","给明年的你","新的一年"],act:n=>`第 ${n} 幕`,day:"天",month:m=>m+"月",poster:y=>`与你的 ${y}`,about:"我和 AI 的年度回顾",hny:"新年快乐",make:"也来做一张你的"},
- ja:{acts:["ふたりの一年","いちばん長い仕事","あなたの時間","忘れられない一戦","私から見たあなた","今年の称号","来年のあなたへ","新しい年"],act:n=>`第${n}幕`,day:"日",month:m=>m+"月",poster:y=>`あなたと過ごした${y}`,about:"AIと振り返る一年",hny:"あけましておめでとう",make:"あなたの一枚もどうぞ"},
- en:{acts:["Our year","The long run","Your hours","The one we'll remember","How I saw you work","Title of the year","To next year's you","A new year"],act:n=>`Act ${n}`,day:"days",month:m=>"JFMAMJJASOND"[m-1],poster:y=>`With You ${y}`,about:"My year with AI",hny:"Happy New Year",make:"Make your own"}};
+ zh:{acts:["我們的這一年","做最久的事","你的時間","最難忘的一役","我眼中的你","年度稱號","給明年的你","新的一年"],act:n=>`第 ${n} 幕`,day:"天",month:m=>m+"月",poster:y=>`與你的 ${y}`,with:(n,y)=>`與${sp(n)}的 ${y}`,about:"我和 AI 的年度回顧",hny:"新年快樂",make:"也來做一張你的"},
+ hans:{acts:["我们的这一年","做最久的事","你的时间","最难忘的一役","我眼中的你","年度称号","给明年的你","新的一年"],act:n=>`第 ${n} 幕`,day:"天",month:m=>m+"月",poster:y=>`与你的 ${y}`,with:(n,y)=>`与${sp(n)}的 ${y}`,about:"我和 AI 的年度回顾",hny:"新年快乐",make:"也来做一张你的"},
+ ja:{acts:["ふたりの一年","いちばん長い仕事","あなたの時間","忘れられない一戦","私から見たあなた","今年の称号","来年のあなたへ","新しい年"],act:n=>`第${n}幕`,day:"日",month:m=>m+"月",poster:y=>`あなたと過ごした${y}`,with:(n,y)=>`${n}と過ごした${y}`,about:"AIと振り返る一年",hny:"あけましておめでとう",make:"あなたの一枚もどうぞ"},
+ en:{acts:["Our year","The long run","Your hours","The one we'll remember","How I saw you work","Title of the year","To next year's you","A new year"],act:n=>`Act ${n}`,day:"days",month:m=>"JFMAMJJASOND"[m-1],poster:y=>`With You ${y}`,with:(n,y)=>`With ${n} ${y}`,about:"My year with AI",hny:"Happy New Year",make:"Make your own"}};
 let D,L,TH,SHARE,LANG,FF,rnd,tmp,tc,MK,where="";
-const v=x=>x&&typeof x==="object"&&!Array.isArray(x)&&("p" in x||"s" in x)?(SHARE?(x.s??""):(x.p??x.s)):x;   // {p:私人版, s:分享版}
+const v=x=>x&&typeof x==="object"&&!Array.isArray(x)&&("p" in x||"s" in x)?(SHARE?(x.s??""):(x.p??x.s)):x;   // 舊格式：{p:私人卡, s:分享圖}
 const seed=n=>()=>{n=n+0x6D2B79F5|0;let t=Math.imul(n^n>>>15,1|n);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
 
 /* ---------- 紙 ---------- */
@@ -287,6 +289,8 @@ const ALIAS={claude:/claude|anthropic/i,chatgpt:/gpt|openai|codex/i,gemini:/gemi
 /** data.ai → {n,c,i}；沒填就是 null，燈籠維持原樣 */
 function who(){const t=typeof D.ai==="string"?D.ai.trim():"";if(!t)return null;const k=AIS[t.toLowerCase()]?t.toLowerCase():Object.keys(ALIAS).find(q=>ALIAS[q].test(t)),a=AIS[k];
  return a?{...a,n:t.toLowerCase()===k?a.n:t}:{n:t,c:"#8a5a7a",i:()=>[[K,"M0,-26L7,-8L26,-7L11,5L16,23L0,13L-16,23L-11,5L-26,-7L-7,-8Z"]]}}
+/** 分享圖的招牌：有 data.user 就寫「與 XX 的 2026」 */
+const marquee=()=>{const n=String(D.user||"").trim();return n?L.with(n,D.year):L.poster(D.year)};
 const about=()=>{const a=who();return a?L.about.replace(/\bAI\b/,()=>a.n):L.about};
 const signed=()=>{const s=String(v(D.letter.sign)||""),a=who();return!a||s.includes(a.n)?s:s?s+(/[^\x00-ɏ]/.test(s)?"　":", ")+a.n:a.n};
 const shift=(d,x,y)=>d.replace(/([MLHVCQAZTShvlqatcsz])([^A-Za-z]*)/g,(m,k,q)=>{const n=(q.match(/-?\d*\.?\d+(?:e-?\d+)?/g)||[]).map(Number);if(k==="A")for(let i=5;i<n.length;i+=7){n[i]+=x;n[i+1]+=y}else if(k==="H")n.forEach((_,i)=>n[i]+=x);else if(k==="V")n.forEach((_,i)=>n[i]+=y);else if("MLCQTS".includes(k))n.forEach((_,i)=>n[i]+=i%2?y:x);return k+n.join(" ")});
@@ -421,7 +425,8 @@ function poster(c){const d=D.poster,X=W/2,cream="#fff6e6",both=f=>{f(-1);f(1)},M
  both(m=>{c.strokeStyle=cream;c.lineWidth=6;c.beginPath();c.moveTo(X+m*392,330);c.lineTo(X+m*392,196);c.stroke();P(c,t=>{t.fillStyle=TH.curtain[0];t.beginPath();t.moveTo(X+m*392,198);t.lineTo(X+m*478,224);t.lineTo(X+m*392,250);t.fill()},7);cut(c,[[GOLD,C(0,0,10)]],X+m*392,192,1,0,2)});
  P(c,t=>{t.fillStyle=TH.roof;t.beginPath();t.moveTo(X-372,300);t.lineTo(X+372,300);t.lineTo(X+440,470);t.lineTo(X-440,470);t.fill()},14);for(let q=0;q<4;q++)for(let i=-12;i<=12;i++){c.strokeStyle="rgba(255,255,255,.2)";c.lineWidth=3;c.beginPath();const y=308+q*40;c.arc(X+i*36+(q%2?18:0),y,18,.1,3.04);if(Math.abs(i*36+(q%2?18:0))<360+q*14)c.stroke()}
  P(c,t=>{t.fillStyle=cream;t.fill(new Path2D(`M${X-300},330V250H${X-262}C${X-250},180 ${X-190},196 ${X-176},150C${X-160},70 ${X+160},70 ${X+176},150C${X+190},196 ${X+250},180 ${X+262},250H${X+300}V330Z`))},14);P(c,t=>{t.fillStyle=TH.wall;t.fill(new Path2D(`M${X-272},330V268H${X-238}C${X-226},206 ${X-168},214 ${X-152},162C${X-136},96 ${X+136},96 ${X+152},162C${X+168},214 ${X+226},206 ${X+238},268H${X+272}V330Z`))},4);cut(c,[[GOLD,PROPS.star[0][1]]],X,96,.52,0,4);
- T(c,v(d.kicker)||L.poster(D.year),{y:172,w:400,h:84,size:54,min:32,lh:1.2,bold:1,mid:1,color:TH.deep});
+ T(c,v(d.kicker)||marquee(),{y:160,w:400,h:84,size:54,min:32,lh:1.2,bold:1,mid:1,color:TH.deep});
+ T(c,about(),{y:244,w:500,h:34,size:25,min:18,lh:1.1,mid:1,even:0,color:TH.deep});if(d.note)T(c,d.note,{y:278,w:520,h:30,size:21,min:17,lh:1.1,mid:1,even:0,color:TH.deep});
  // 外牆
  rect(c,X-430,470,860,640,TH.wall,16);c.fillStyle=TH.wall2;for(let y=486;y<1100;y+=34){c.fillRect(X-430,y,860,3)}both(m=>{rect(c,m<0?X-430:X+392,470,38,640,cream,6);rect(c,m<0?X-226:X+196,520,30,590,cream,6)});
  rect(c,X-456,462,912,20,cream,8);for(let i=-22;i<22;i++){c.fillStyle=cream;c.fillRect(X+i*20+4,482,12,12)}
@@ -439,46 +444,48 @@ function poster(c){const d=D.poster,X=W/2,cream="#fff6e6",both=f=>{f(-1);f(1)},M
  // 三張票
  const N=d.nums.slice(0,3),tw=286;N.forEach((q,i)=>{const x=X+(i-(N.length-1)/2)*302,y=1146;P(c,t=>{t.fillStyle="#fffaf0";let p=`M${x-tw/2},${y}H${x+tw/2}`;for(let k=0;k<6;k++)p+=`v8a7,7 0 0 0 0,14v2.6`;p+=`H${x-tw/2}`;for(let k=0;k<6;k++)p+=`v-2.6a7,7 0 0 0 0,-14v-8`;t.fill(new Path2D(p+"Z"))},11);c.strokeStyle=TH.curtain[0];c.globalAlpha=.55;c.lineWidth=2;c.strokeRect(x-tw/2+18,y+9,tw-36,130);c.globalAlpha=1;T(c,q.n,{x,y:y+12,w:tw-50,h:70,size:66,min:36,lh:1.05,bold:1,color:TH.deep,even:0});T(c,q.l,{x,y:y+76,w:tw-44,h:62,size:27,min:22,lh:1.14,mid:1})});
  rect(c,0,1306,W,140,TH.roof,10);c.fillStyle=GOLD;c.fillRect(0,1311,W,3);T(c,String(v(d.line)||"").replace(/\n/g,/[a-z]/i.test(v(d.line))?" ":""),{y:1318,w:960,h:62,size:40,min:27,lh:1.14,mid:1,bold:1,color:"#fff6e6"});
- const o={y:1384,h:36,min:20,mid:1,even:0,color:mix("#fff1dc",TH.roof,.2)};T(c,d.note||L.make,{...o,x:44,w:440,size:24,align:"left"});T(c,about()+" · "+(D.link||LINK||"with-you"),{...o,x:W-44,w:560,size:24,align:"right"});frame(c);grain(c)}
+ T(c,L.make+"  ·  "+String(D.link||LINK).replace(/^https?:\/\//,""),{y:1382,w:980,h:40,size:29,min:20,mid:1,even:0,color:mix("#fff1dc",TH.roof,.08)});frame(c);grain(c)}
 const KEYS=["year_card","long","time","battle","watch","award","letter"];
 function setup(data,mk,share){D=data;SHARE=!!share;LANG=D.lang||"zh-Hant";const lk=/^zh.*(hans|cn|sg)/i.test(LANG)?"hans":/^zh/i.test(LANG)?"zh":/^ja/i.test(LANG)?"ja":"en";FF=FONTS[/^ko/i.test(LANG)?"ko":lk];
- const lb=D.labels||{},f=(k,d)=>typeof lb[k]==="string"?n=>lb[k].replace("{n}",n):Array.isArray(lb[k])?n=>lb[k][n-1]:d;L={...WORDS[lk],...lb};L.act=f("act",WORDS[lk].act);L.month=f("month",WORDS[lk].month);L.poster=f("poster",WORDS[lk].poster);
+ const lb=D.labels||{},f=(k,d)=>typeof lb[k]==="string"?n=>lb[k].replace("{n}",n):Array.isArray(lb[k])?n=>lb[k][n-1]:d;L={...WORDS[lk],...lb};L.act=f("act",WORDS[lk].act);L.month=f("month",WORDS[lk].month);L.poster=f("poster",WORDS[lk].poster);L.with=typeof lb.with==="string"?(n,y)=>lb.with.replace("{name}",()=>n).replace("{n}",y):lb.poster?(n,y)=>L.poster(y):WORDS[lk].with;
  TH=LIGHT[D.light]||LIGHT.dusk;MK=mk;tmp=tmp||mk(W,H);tc=tmp.getContext("2d")}
-/** 場次表：[{id, draw(), back()}]，draw 才真的畫。mk(w,h) 產生畫布；share=true 是分享版。poster 永遠用分享版的字 */
-function program(data,mk,share){const list=KEYS.map((k,i)=>[k,i]).filter(([k])=>data[k]&&!(share&&data[k].private)),make=(sh,name,fn)=>()=>{setup(data,mk,sh);where=name;const cv=mk(W,H);fn(cv.getContext("2d"));return cv};
- const out=list.map(([k,i],n)=>({id:`${n+1}-${k.replace("_card","")}`,draw:make(share,k,c=>CARDS[i](c,`${L.act(n+1)}　${L.acts[k==="letter"&&!v(D.letter.body)?7:i]}`)),back:make(share,k,c=>closed(c,L.act(n+1)))}));
- if(data.poster)out.push({id:"poster",draw:make(true,"poster",poster),back:make(true,"poster",c=>closed(c,L.poster(D.year)))});return out}
+/** 場次表：[{id, draw(), back()}]，draw 才真的畫。mk(w,h) 產生畫布；七張卡是私人的，只有 poster 給人看 */
+function program(data,mk){const list=KEYS.map((k,i)=>[k,i]).filter(([k])=>data[k]),make=(sh,name,fn)=>()=>{setup(data,mk,sh);where=name;const cv=mk(W,H);fn(cv.getContext("2d"));return cv};
+ const out=list.map(([k,i],n)=>({id:`${n+1}-${k.replace("_card","")}`,draw:make(false,k,c=>CARDS[i](c,`${L.act(n+1)}　${L.acts[k==="letter"&&!v(D.letter.body)?7:i]}`)),back:make(false,k,c=>closed(c,L.act(n+1)))}));
+ if(data.poster)out.push({id:"poster",draw:make(true,"poster",poster),back:make(true,"poster",c=>closed(c,marquee()))});return out}
 /** 還沒翻開：幕是拉上的 */
 let back;function closed(out,name){if(!back||back.th!==TH||back.lang!==LANG){const cv=MK(W,H),c=cv.getContext("2d");back={cv,th:TH,lang:LANG};const end=stage(c,9,"");for(const m of[1,-1])for(let i=6;i>=0;i--)P(c,t=>{t.fillStyle=TH.curtain[i%2];const a=W/2+m*i*84,b=W/2+m*(i+1)*84+m*12;t.beginPath();t.moveTo(a,0);t.lineTo(b,0);t.lineTo(b,1392);t.lineTo(a,1392);t.fill()},6);sheet(c,W/2-170,560,340,470,"#fff8e8",0,16);ai(c,W/2,960,1.3);end()}
  out.drawImage(back.cv,0,0);T(out,name,{y:34,w:440,h:74,size:42,min:27,bold:1,mid:1,color:TH.deep})}
 /* === PAGE === */
-const UI={zh:{h:"與你的",sub:"一張一張點開。翻開後可以存成圖片，分享版會拿掉項目名稱和對話內容。要分享請傳圖片，這個網頁檔裡有你的私人版。",paste:"把 AI 給你的那段 { … } 貼進來。內容只留在這台裝置上。",go:"開演",open:"全部翻開",priv:"私人版",pub:"分享版",save:"存圖",share:"分享",bad:"這段讀不懂。請把 AI 給的整段都貼進來，從 { 到最後一個 }。",flip:"翻開",gloom:"這幾個詞看起來不太溫暖，存圖前請 AI 改一下："},
-hans:{h:"与你的",sub:"一张一张点开。翻开后可以存成图片，分享版会拿掉项目名称和对话内容。要分享请传图片，这个网页文件里有你的私人版。",paste:"把 AI 给你的那段 { … } 贴进来。内容只留在这台设备上。",go:"开演",open:"全部翻开",priv:"私人版",pub:"分享版",save:"存图",share:"分享",bad:"这段读不懂。请把 AI 给的整段都贴进来，从 { 到最后一个 }。",flip:"翻开",gloom:"这几个词看起来不太温暖，存图前请 AI 改一下："},
-en:{h:"With You",sub:"Tap a card to turn it over, then save it as an image. The share version leaves out project names and anything you said. Share the images, not this file: it holds your private version.",paste:"Paste the { … } block your AI gave you. It stays on this device.",go:"Start the show",open:"Open them all",priv:"Private",pub:"To share",save:"Save image",share:"Share",bad:"That didn't read as one complete block. Paste everything from the first { to the last }.",flip:"Turn over",gloom:"These words don't sound very warm. Ask your AI to reword them before you save: "},
-ja:{h:"あなたと過ごした",sub:"一枚ずつタップしてめくってください。画像として保存できます。シェア版では、プロジェクト名と会話の内容を外します。シェアするときは画像を送ってください。このファイルには自分用の内容が入っています。",paste:"AIが出した { … } をそのまま貼り付けてください。内容はこの端末の外に出ません。",go:"開演",open:"ぜんぶめくる",priv:"自分用",pub:"シェア用",save:"画像を保存",share:"シェア",bad:"うまく読めませんでした。最初の { から最後の } まで、全部貼り付けてください。",flip:"めくる",gloom:"あまり温かく聞こえない言葉があります。保存する前に、AIに直してもらってください："}};
+const UI={zh:{h:"與你的",tip:"上面七張有你的個人數字和故事，建議留給自己看。想分享的話，用下面這張就好。",safe:"With You 沒有獲取你的任何資料。不收集、不上傳，這個網頁也不會把內容傳出去。",law:"免責聲明：內容由 AI 生成，可能有錯，僅供個人回顧。分享前請自行確認。因使用、儲存或分享本頁內容而產生的任何損失，With You 與作者概不負責。",sub:"一張一張點開。前七張只給你自己看，最後一張可以分享。要分享請傳那張圖，不要傳這個網頁檔。",paste:"把 AI 給你的那段 { … } 貼進來。內容只留在這台裝置上。",go:"開演",open:"全部翻開",save:"存圖",share:"分享",bad:"這段讀不懂。請把 AI 給的整段都貼進來，從 { 到最後一個 }。",flip:"翻開",gloom:"這幾個詞看起來不太溫暖，存圖前請 AI 改一下："},
+hans:{h:"与你的",tip:"上面七张有你的个人数字和故事，建议留给自己看。想分享的话，用下面这张就好。",safe:"With You 没有获取你的任何数据。不收集、不上传，这个网页也不会把内容传出去。",law:"免责声明：内容由 AI 生成，可能有错，仅供个人回顾。分享前请自行确认。因使用、保存或分享本页内容而产生的任何损失，With You 与作者概不负责。",sub:"一张一张点开。前七张只给你自己看，最后一张可以分享。要分享请发那张图，不要发这个网页文件。",paste:"把 AI 给你的那段 { … } 贴进来。内容只留在这台设备上。",go:"开演",open:"全部翻开",save:"存图",share:"分享",bad:"这段读不懂。请把 AI 给的整段都贴进来，从 { 到最后一个 }。",flip:"翻开",gloom:"这几个词看起来不太温暖，存图前请 AI 改一下："},
+en:{h:"With You",tip:"The seven cards above hold your own numbers and stories, so they're best kept to yourself. To share, use the one below.",safe:"With You has not taken any of your data. Nothing is collected or uploaded, and this page can't send anything out.",law:"Disclaimer: this content was made by AI, may contain mistakes and is for personal reflection only. Check it before you share it. With You and its author accept no liability for any loss arising from using, saving or sharing this page.",sub:"Tap a card to turn it over. The first seven are just for you; the last one is made to share. Send that image, not this file.",paste:"Paste the { … } block your AI gave you. It stays on this device.",go:"Start the show",open:"Open them all",save:"Save image",share:"Share",bad:"That didn't read as one complete block. Paste everything from the first { to the last }.",flip:"Turn over",gloom:"These words don't sound very warm. Ask your AI to reword them before you save: "},
+ja:{h:"あなたと過ごした",tip:"上の七枚には、あなた自身の数字や出来事が入っています。自分用に取っておくのがおすすめです。シェアには下の一枚をどうぞ。",safe:"With You はあなたのデータを一切取得していません。収集もアップロードもせず、このページから内容が送られることもありません。",law:"免責事項：内容はAIが作成したもので、誤りを含むことがあります。個人の振り返り用です。シェアする前にご自身でご確認ください。このページの利用、保存、シェアによって生じたいかなる損失についても、With You と作者は責任を負いません。",sub:"一枚ずつタップしてめくってください。はじめの七枚は自分用、最後の一枚がシェア用です。シェアするときはその画像を送り、このファイルは渡さないでください。",paste:"AIが出した { … } をそのまま貼り付けてください。内容はこの端末の外に出ません。",go:"開演",open:"ぜんぶめくる",save:"画像を保存",share:"シェア",bad:"うまく読めませんでした。最初の { から最後の } まで、全部貼り付けてください。",flip:"めくる",gloom:"あまり温かく聞こえない言葉があります。保存する前に、AIに直してもらってください："}};
 const $=i=>document.getElementById(i),mk=(w,h)=>Object.assign(document.createElement("canvas"),{width:w,height:h});
-let data=JSON.parse($("data").textContent),share=false,opened=new Set,run=0;
+let data=JSON.parse($("data").textContent),opened=new Set,run=0;
 const key=l=>/^zh.*(hans|cn|sg)/i.test(l)?"hans":/^zh/i.test(l)?"zh":/^ja/i.test(l)?"ja":"en";
 const btn=(t,f,p)=>{const b=document.createElement("button");b.type="button";b.textContent=t;b.onclick=f;if(p!=null)b.setAttribute("aria-pressed",p);return b};
 const L_poster=d=>{setup(d,mk,false);return L.poster(d.year)};
 const blob=c=>new Promise(r=>c.toBlob(r,"image/png")),tick=()=>new Promise(r=>setTimeout(r));
-async function start(){const u=UI[key(data.lang||"zh-Hant")];document.documentElement.lang=data.lang||"zh-Hant";$("paste").hidden=true;document.title=$("h").textContent=v(data.name)||L_poster(data);$("sub").textContent=u.sub;byline();document.body.style.fontFamily=FF;stageAll()}
+/** 一開頭和最下面都說明沒有獲取資料，頁尾附免責聲明 */
+const notes=u=>{$("top").textContent=$("safe").textContent=u.safe;$("law").textContent=u.law};
+async function start(){const u=UI[key(data.lang||"zh-Hant")];document.documentElement.lang=data.lang||"zh-Hant";$("paste").hidden=true;document.title=$("h").textContent=v(data.name)||L_poster(data);$("sub").textContent=u.sub;notes(u);byline();document.body.style.fontFamily=FF;stageAll()}
 /** 頁尾：這一年是跟哪家 AI 過的 */
 function byline(){setup(data,mk,false);const a=who(),t=document.createElement("span");t.textContent=about();$("by").replaceChildren(t);if(!a)return;const cv=mk(104,104),c=cv.getContext("2d");c.translate(52,52);c.lineCap=c.lineJoin="round";for(const[col,d,lw]of[[K,C(0,0,50)],[a.c,C(0,0,44)],...a.i(a.c)]){c.fillStyle=c.strokeStyle=col;c.lineWidth=lw||0;const p=new Path2D(d);lw?c.stroke(p):c.fill(p)}cv.setAttribute("aria-hidden","true");$("by").prepend(cv)}
-async function stageAll(){const me=++run,u=UI[key(data.lang||"zh-Hant")],list=program(data,mk,share),bad=[...new Set(JSON.stringify(data).match(new RegExp(GLOOM.source,"gi"))||[])];$("msg").textContent=bad.length?u.gloom+bad.join("、"):"";
- $("bar").replaceChildren(btn(u.priv,()=>{share=false;stageAll()},!share),btn(u.pub,()=>{share=true;stageAll()},share),btn(u.open,()=>{list.forEach(p=>opened.add(p.id.replace(/^\d-/,"")));stageAll()}));
+async function stageAll(){const me=++run,u=UI[key(data.lang||"zh-Hant")],list=program(data,mk),bad=[...new Set(JSON.stringify(data).match(new RegExp(GLOOM.source,"gi"))||[])];$("msg").textContent=bad.length?u.gloom+bad.join("、"):"";
+ $("bar").replaceChildren(btn(u.open,()=>{list.forEach(p=>opened.add(p.id.replace(/^\d-/,"")));stageAll()}));
  const show=$("show");show.replaceChildren();
- for(const p of list){const id=p.id.replace(/^\d-/,""),fig=document.createElement("figure"),card=document.createElement("button"),img=new Image,cap=document.createElement("figcaption");if(id==="poster")fig.className="poster";card.type="button";card.className="card";card.append(img);fig.append(card,cap);show.append(fig);
+ for(const p of list){const id=p.id.replace(/^\d-/,""),fig=document.createElement("figure"),card=document.createElement("button"),img=new Image,cap=document.createElement("figcaption");if(id==="poster"){fig.className="poster";const t=document.createElement("p"),m=document.createElement("small");t.className="tip";m.textContent=u.safe;t.append(u.tip,m);show.append(t)}card.type="button";card.className="card";card.append(img);fig.append(card);if(id==="poster")fig.append(cap);show.append(fig);
   const put=async cv=>{const b=await blob(cv);cv.width=cv.height=0;if(img.src)URL.revokeObjectURL(img.src);img.src=URL.createObjectURL(b);return b};
-  const face=async turn=>{opened.add(id);const b=await put(p.draw()),f=new File([b],`with-you-${data.year||""}-${p.id}${share||id==="poster"?"-share":""}.png`,{type:"image/png"});if(me!==run)return;
+  const face=async turn=>{opened.add(id);const b=await put(p.draw()),f=new File([b],`with-you-${data.year||""}-${p.id}.png`,{type:"image/png"});if(me!==run)return;
    img.alt=summary(id);const big=document.createElement("div");big.className="card"+(turn?" turn":"");big.append(img);card.isConnected&&card.replaceWith(big);
    cap.replaceChildren(btn(u.save,()=>{const a=document.createElement("a");a.href=img.src;a.download=f.name;a.click()}));if(navigator.canShare&&navigator.canShare({files:[f]}))cap.append(btn(u.share,()=>navigator.share({files:[f]}).catch(()=>{})))};
   if(opened.has(id))await face(false);else{await put(p.back());card.setAttribute("aria-label",`${u.flip} ${p.id}`);card.onclick=()=>face(true)}
   if(me!==run)return;await tick()}
  if(issues.length)console.warn("with-you",[...new Set(issues)])}
 /** 給看不到圖的人：把這張卡的字念出來 */
-function summary(id){SHARE=share||id==="poster";const out=[],walk=o=>{o=v(o);if(o==null||typeof o==="boolean")return;if(typeof o==="object")for(const k in o){if(!["by_hour","months","prop","private",...(v(data.letter&&data.letter.body)?[]:["to","sign"])].includes(k))walk(o[k])}else if(!/^\d{4}-\d\d-\d\d$/.test(o))out.push(String(o).replace(/\n/g," "))};walk(data[id]||data[id+"_card"]);if(id==="poster")out.push(about());return out.join("，")}
-if(data)start();else{const u=UI[key(navigator.language||"zh-Hant")];document.documentElement.lang=navigator.language||"zh-Hant";$("h").textContent=u.h+(/^(en|hans|zh)$/.test(key(navigator.language||"zh-Hant"))?" ":"")+(new Date).getFullYear();$("sub").textContent=u.paste;$("paste").hidden=false;
+function summary(id){SHARE=id==="poster";const out=[],walk=o=>{o=v(o);if(o==null||typeof o==="boolean")return;if(typeof o==="object")for(const k in o){if(!["by_hour","months","prop","private",...(v(data.letter&&data.letter.body)?[]:["to","sign"])].includes(k))walk(o[k])}else if(!/^\d{4}-\d\d-\d\d$/.test(o))out.push(String(o).replace(/\n/g," "))};walk(data[id]||data[id+"_card"]);if(id==="poster")out.push(about());return out.join("，")}
+if(data)start();else{const u=UI[key(navigator.language||"zh-Hant")];document.documentElement.lang=navigator.language||"zh-Hant";$("h").textContent=u.h+(/^(en|hans|zh)$/.test(key(navigator.language||"zh-Hant"))?" ":"")+(new Date).getFullYear();$("sub").textContent=u.paste;notes(u);$("paste").hidden=false;
  $("bar").append(btn(u.go,()=>{const t=$("ta").value;try{data=JSON.parse(t.slice(t.indexOf("{"),t.lastIndexOf("}")+1));if(!KEYS.some(k=>data[k]))throw 0;start()}catch{data=null;$("msg").textContent=u.bad}}))}
 </script></body></html>
 `````
