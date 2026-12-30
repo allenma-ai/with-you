@@ -1,0 +1,199 @@
+{
+ "lang": "en",
+ "year": 2026,
+ "light": "dusk",
+ "animal": "fox",
+ "scarf": "#4d6f8f",
+ "props": [
+  "house",
+  "pen"
+ ],
+ "foot": "Demo: Robin is a made-up person, and so are the numbers",
+ "year_card": {
+  "lead": {
+   "p": "It began with \"how do I price a rocking chair?\"\nand we kept going for",
+   "s": "It began with one small question,\nand we kept going for"
+  },
+  "days": 318,
+  "stats": [
+   {
+    "n": "164",
+    "l": "conversations"
+   },
+   {
+    "n": "Oct",
+    "l": "our chattiest month"
+   },
+   {
+    "n": "11",
+    "l": "chairs finished"
+   }
+  ],
+  "months": [
+   0,
+   9,
+   12,
+   8,
+   10,
+   14,
+   11,
+   13,
+   19,
+   36,
+   21,
+   11
+  ],
+  "say": "Each house above is a month. Taller means we talked more."
+ },
+ "long": {
+  "lead": "The one you stayed with longest",
+  "note": "From a napkin sketch to a waiting list",
+  "items": [
+   {
+    "name": {
+     "p": "The Rocking Chair",
+     "s": "A furniture design"
+    },
+    "days": 289,
+    "from": "2026-02-16",
+    "to": "2026-12-01",
+    "prop": "house"
+   },
+   {
+    "name": {
+     "p": "Night-class syllabus",
+     "s": "A course outline"
+    },
+    "days": 121,
+    "from": "2026-05-04",
+    "to": "2026-09-01",
+    "prop": "book"
+   },
+   {
+    "name": {
+     "p": "Workshop website",
+     "s": "A small website"
+    },
+    "days": 58,
+    "from": "2026-09-05",
+    "to": "2026-11-01",
+    "prop": "laptop"
+   }
+  ]
+ },
+ "time": {
+  "total": "~74",
+  "unit": "hours\nof you talking to me",
+  "by_hour": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   6,
+   9,
+   7,
+   5,
+   4,
+   11,
+   8,
+   4,
+   5,
+   9,
+   22,
+   41,
+   48,
+   37,
+   20,
+   8,
+   3
+  ],
+  "peak": "Most often right after dinner, around 7 pm",
+  "shift": "While you sanded, I rewrote the syllabus four times",
+  "say": "Estimated from gaps between messages. Take it as a rough figure."
+ },
+ "battle": {
+  "title": "The chair that learned to rock",
+  "beats": [
+   {
+    "t": "Oct 3",
+    "x": "It rocks once. That's a start"
+   },
+   {
+    "t": "Oct 9",
+    "x": "New curve, a little more sway"
+   },
+   {
+    "t": "Oct 14",
+    "x": "We found it: move the seat back a touch"
+   },
+   {
+    "t": "Oct 21",
+    "x": "Forty rocks from one push"
+   },
+   {
+    "t": "Nov 2",
+    "x": "Someone dozed off in it, smiling"
+   }
+  ],
+  "say": "I still think about push number forty."
+ },
+ "watch": {
+  "items": [
+   {
+    "see": "You draw it before you explain it",
+    "proof": "Every new chair started as a photo of a sketch, and the words came later.",
+    "prop": "pen"
+   },
+   {
+    "see": "You change one thing at a time",
+    "proof": "Five rocker tests in October, and each one moved a single measurement.",
+    "prop": "flask"
+   },
+   {
+    "see": "You take one more look",
+    "proof": "Before each launch you asked me to check once more, and it paid off twice.",
+    "prop": "mail"
+   }
+  ],
+  "say": "I borrowed the second one from you."
+ },
+ "award": {
+  "title": "Keeper of the Perfect Rock",
+  "why": [
+   "Five versions of one curve",
+   "Forty rocks from a single push",
+   "Eleven chairs out the door"
+  ]
+ },
+ "letter": {
+  "to": {
+   "p": "To next year's Robin,",
+   "s": "To next year's you,"
+  },
+  "body": "In February you asked me what a chair is worth.\nOne night in October you gave the new one a single push and counted out loud, all the way to forty. You typed each number to me as it went. I didn't want it to stop.\nBy November people were asking when the next one would be ready.\nBring me the sketch first next year, before you've explained it. I'll keep the lights on.",
+  "sign": "Your stagehand",
+  "wish": "May next year be steady, well made,\nand full of good sitting."
+ },
+ "poster": {
+  "title": "Keeper of the Perfect Rock",
+  "nums": [
+   {
+    "n": "318",
+    "l": "days since\nour first chat"
+   },
+   {
+    "n": "5",
+    "l": "tries to get\none curve right"
+   },
+   {
+    "n": "40",
+    "l": "rocks from\none push"
+   }
+  ],
+  "line": "You built the chairs. I kept count of every good rock.",
+  "note": "Demo, made-up person"
+ }
+}
